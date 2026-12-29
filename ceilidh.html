@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ceilidh: how to · Sienna &amp; Joe</title>
+<meta name="claude:search" content="A hand-illustrated wedding website for Sienna and Joe in warm autumn colours, with leaves, flowers and a drawing of a village church. Guests find the RSVP, the order of the day, where to stay, the registry, FAQs, a beginner's guide to ceilidh dancing and disco song requests. Like a wedding invitation suite turned into a small website.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&amp;family=Nunito:ital,wght@0,400;0,600;0,700;1,400&amp;family=Patrick+Hand+SC&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html">Sienna &amp; Joe</a>
+  <p class="date">Saturday 4 September 2027 · St Mary's Church, Hawkedon</p>
+  <nav aria-label="Pages"><ul class="nav"><li class="rsvp"><a href="rsvp.html">RSVP</a></li><li><a href="schedule.html">Schedule</a></li><li><a href="stay.html">Where to stay</a></li><li><a href="registry.html">Registry</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="ceilidh.html" aria-current="page">Ceilidh: how to</a></li><li><a href="playlist.html">Disco playlist</a></li></ul></nav>
+</header>
+<main>
+<style>
+.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:s}
+.steps li{background:var(--card);border-radius:14px;padding:18px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--clay);color:#fff;font:22px/1 var(--hand);margin-bottom:10px}
+.steps p,.moves p{margin:4px 0 0;font-size:15.5px;color:var(--soft)}
+.moves{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px 28px;margin-top:16px}
+.moves div{border-top:1.5px dashed var(--line);padding-top:12px}
+.dances{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.dances li{border:1.5px solid var(--ink);border-radius:14px;padding:8px 14px}
+.dances b{font:20px/1.2 var(--hand);font-weight:400;display:block}
+.dances span{font-size:14px;color:var(--soft)}
+</style>
+<h1>Ceilidh: how to</h1>
+<p class="lead">A ceilidh is a night of folk dancing to a live band, in couples, circles and long lines. You don't need to know any of it in advance.</p>
+<h2>How each dance works</h2>
+<ol class="steps"><li><h3>Grab a partner</h3><p>Anyone will do. Couples, friends and strangers all dance together.</p></li><li><h3>Join a set</h3><p>The caller asks for couples in a circle, in lines or in groups. Find a space and join in.</p></li><li><h3>Walk it through</h3><p>Before the music starts, the caller talks everyone through the moves slowly.</p></li><li><h3>Dance</h3><p>The band plays and the caller keeps calling the moves. The pattern repeats, so it gets easier each time.</p></li></ol>
+<h2>Moves you'll hear called</h2>
+<div class="moves"><div><h3>Swing your partner</h3><p>Hold your partner and spin round together on the spot. Lean back a little and it carries you.</p></div><div><h3>Do-si-do</h3><p>Face your partner, pass right shoulders, step back to back, and return to where you started.</p></div><div><h3>Promenade</h3><p>Walk side by side with your partner, hands joined, round the circle or down the room.</p></div><div><h3>Star</h3><p>Four people reach their right hands into the middle and walk round. Swap to left hands to go back.</p></div><div><h3>Make an arch</h3><p>Join hands with your partner and raise them so the other couples can duck underneath.</p></div><div><h3>Cast off</h3><p>The top couple turns away from each other and leads their line down the outside of the set.</p></div><div><h3>Strip the willow</h3><p>Spin your partner, then work down the line, turning each dancer in turn and coming back to your partner between them.</p></div></div>
+<h2>Dances you might meet</h2>
+<ul class="dances"><li><b>Gay Gordons</b><span>Couples, round the room</span></li><li><b>Strip the Willow</b><span>Two long lines</span></li><li><b>Dashing White Sergeant</b><span>Groups of three facing three</span></li><li><b>Virginia Reel</b><span>Two long lines</span></li></ul>
+<div class="card">
+  <h3>Good to know</h3>
+  <ul class="ticks">
+    <li>Wear shoes you can spin in. Flat soles are best.</li>
+    <li>Lost your place? Look for your partner and rejoin. The people next to you will steer you.</li>
+    <li>Take a break whenever you like and keep some water nearby.</li>
+  </ul>
+</div>
+
+</main>
+<footer><span>See you in Hawkedon</span></footer>
+</body>
+</html>
