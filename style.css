@@ -19,7 +19,7 @@ a:focus-visible{outline:2px solid var(--clay);outline-offset:3px;border-radius:4
 
 /* Leaves in the four corners: Sienna's artwork, transparent WebP. */
 body{position:relative}
-.corner{position:absolute;z-index:0;width:clamp(150px,26vw,360px);height:auto;pointer-events:none}
+.corner{position:absolute;z-index:0;width:clamp(190px,32vw,460px);height:auto;pointer-events:none}
 .tl{top:0;left:0}.tr{top:0;right:0}.bl{bottom:0;left:0}.br{bottom:0;right:0}
 .home,header,main{position:relative;z-index:1}
 header{padding-top:clamp(70px,9vw,120px)!important}
